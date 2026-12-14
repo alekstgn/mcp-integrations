@@ -1,0 +1,7 @@
+# Настройка GitHub MCP.
+# Токен хранится в переменной окружения GITHUB_PAT_TOKEN
+# (в этом файле только её имя — секрет не пишем в конфиг).
+
+[mcp_servers.github]
+url = "https://api.githubcopilot.com/mcp/"
+bearer_token_env_var = "GITHUB_PAT_TOKEN"
